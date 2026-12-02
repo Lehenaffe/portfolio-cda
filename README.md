@@ -87,10 +87,11 @@ Participation à la mise en place de la sécurité de l'API Match, notamment :
 - Configuration des paramètres JWT dans `application.properties`, notamment le secret et la durée d'expiration des jetons.
 
 ### Défis techniques rencontrés
-Concevoir un modèle de données permettant de relier un match à plusieurs clubs tout en distinguant les rôles domicile et extérieur.
-Sécuriser les API avec Spring Security et JWT.
-Assurer la communication entre les deux API grâce à WebClient.
-Mettre en œuvre un travail collaboratif avec Git et GitLab tout en gérant les merges et les évolutions du projet.
+
+- Concevoir un modèle de données permettant de relier un match à plusieurs clubs tout en distinguant les rôles domicile et extérieur.
+- Sécuriser les API avec Spring Security et JWT.
+- Assurer la communication entre les deux API grâce à WebClient.
+- Mettre en œuvre un travail collaboratif avec Git et GitLab tout en gérant les merges et les évolutions du projet.
 
 ### Compétences mises en pratique
 
@@ -107,6 +108,7 @@ Avant le développement, nous avons réalisé plusieurs travaux de conception :
   - **d'une API Match :** gestion des matchs, des rencontres et des clubs de football
   - **d'une API Paris :** gestion des paris et des relations avec les utilisateurs
   - **d'une application frontend Angular dédiée à l'interface utilisateur**
+
 
 ## Architecture de l'application
 
