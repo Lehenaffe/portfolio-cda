@@ -46,7 +46,7 @@ Principales réalisations :
 ✔ Développement de plusieurs endpoints REST
 ✔ Mise en place de Spring Security et JWT
 ✔ Réalisation de tests unitaires sur l'API Club
-✔ Participation à l'architecture microservices du projet
+✔ Participation à l'architecture microservices du projeT
 
 Dans le cadre de ce projet collectif, j'ai principalement contribué au développement de l'API Match avec Java et Spring Boot. Mes travaux ont porté sur la gestion des matchs, les opérations de consultation, les tests unitaires sur certaines fonctionnalités de l'API Clubs et la sécurisation des endpoints.
 
@@ -55,7 +55,7 @@ Dans le cadre de ce projet collectif, j'ai principalement contribué au dévelop
 - Conception et développement de l'entité `Match` et de son modèle de données
 - Développement des couches : Repository, Service et Controller.
 - Conception du modèle de données des rencontres de football à travers une entité Rencontre faisant le lien entre les entités Match et Club.
-Cette modélisation permettait d'associer à chaque participation d'un club :
+Cette modélisation permet d'associer à chaque participation d'un club :
 - son rôle dans le match (DOMICILE ou EXTERIEUR) ;
 - le nombre de buts marqués ;
 - les informations relatives à la rencontre concernée.
@@ -100,7 +100,7 @@ Avant le développement, nous avons réalisé plusieurs travaux de conception :
 - Définition d'une architecture organisée composée :
   - **d'une API Match :** gestion des matchs, des rencontres et des clubs de football
   - **d'une API Paris :** gestion des paris et des relations avec les utilisateurs
-  - **d'une application frontend Angular dédiée à l'interface utilisateur
+  - **d'une application frontend Angular dédiée à l'interface utilisateur**
 - Mise en place de deux bases de données MySQL distinctes, associées aux deux API backend : Match et Paris.
 
 ## Architecture de l'application
