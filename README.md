@@ -2,7 +2,7 @@
 
 ## Présentation du projet
 
-Ce projet collectif a été réalisé dans le cadre de ma formation de conceptrice développeuse d’applications.
+Ce projet collectif a été réalisé dans le cadre de ma formation de conceptrice développeuse d’applications (titre RNCP niveau 6).
 
 L’objectif était de concevoir et de développer une application permettant de gérer des paris sportifs portant sur des matchs de football.
 
@@ -48,19 +48,19 @@ Principales réalisations
 - Réalisation de tests unitaires sur l'API Club
 - Participation à l'architecture en services du projet
 
-Dans le cadre de ce projet collectif, j'ai principalement contribué au développement de l'API Match avec Java et Spring Boot. Mes travaux ont porté sur la gestion des matchs, les opérations de consultation, les tests unitaires sur certaines fonctionnalités de l'API Clubs et la sécurisation des endpoints.
+Dans le cadre de ce projet, j'ai principalement contribué au développement de l'API Match avec Java et Spring Boot. Mes travaux ont porté sur la gestion des matchs, les opérations de consultation, les tests unitaires sur certaines fonctionnalités de l'API Clubs et la sécurisation des endpoints.
 
 ### 1. Développement de l'API Match
 
 - Conception et développement de l'entité `Match` et de son modèle de données
 - Développement des couches : Repository, Service et Controller.
-- Conception du modèle de données des rencontres de football à travers une entité Rencontre faisant le lien entre les entités Match et Club.
+- Conception du modèle de données des rencontres à travers une entité Rencontre faisant le lien entre les entités Match et Club.
 Cette modélisation permet d'associer à chaque participation d'un club :
-- son rôle dans le match (DOMICILE ou EXTERIEUR) ;
-- le nombre de buts marqués ;
-- les informations relatives à la rencontre concernée.
+  - son rôle dans le match (DOMICILE ou EXTERIEUR) ;
+  - le nombre de buts marqués ;
+  - les informations relatives à la rencontre concernée.
 
-Une contrainte d'unicité a également été mise en place afin d'empêcher l'association d'un même club plusieurs fois à un même match.
+Une contrainte d'unicité a également été mise en place afin d'empêcher l'association d'un même club à un même match.
 - Développement de la création d'un match avec sa date, son club à domicile et son club à l'extérieur.
 - Implémentation des fonctionnalités `getById` et `getAllMatch` pour consulter un match par son identifiant ou récupérer la liste des matchs.
 - Mise à jour des services et des controllers associés.
@@ -107,7 +107,7 @@ Avant le développement, nous avons réalisé plusieurs travaux de conception :
 - Définition de l'architecture applicative et découpage des services :
   - **d'une API Match :** gestion des matchs, des rencontres et des clubs de football
   - **d'une API Paris :** gestion des paris et des relations avec les utilisateurs
-  - **d'une application frontend Angular dédiée à l'interface utilisateur**
+  - **d'une application frontend Angular** dédiée à l'interface utilisateur
 
 
 ## Architecture de l'application
@@ -141,5 +141,4 @@ Le projet a été mené en équipe selon une organisation agile basée sur trois
 Les besoins ont été formalisés sous forme de user stories dans GitLab. Chaque membre de l'équipe a pris en charge différentes tâches en fonction des priorités de chaque sprint.
 Git et GitLab ont été utilisés pour la gestion de versions, le suivi des tâches et la collaboration entre développeurs.
 
-Projet collectif réalisé durant ma formation de conceptrice développeuse d’applications (titre professionnel de niveau 6).
 
